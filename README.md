@@ -5,14 +5,14 @@
 
 #### Frontend & Core Web
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,redux,&perline=5" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,redux,angular,&perline=5" />
 </p>
 
 
 #### Backend & Databases
 <p align="left">
   <!-- باقي الآيقونات من Skillicons -->
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,prisma&perline=5" height="48" valign="middle" /><br><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=5" height="48" valign="middle" /><br><br/>
   <img src="https://skillicons.dev/icons?i=dotnet,cs,mysql&perline=5" height="48" valign="middle" />
   <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="48" valign="middle" />
   <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="48" valign="middle" />
@@ -28,7 +28,7 @@
 #### Foundational Knowledge (DevOps & Logic)
 *I am actively building my expertise in these core technologies:*
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,docker,githubactions,tailwind&perline=4" />
+  <img src="https://skillicons.dev/icons?i=ts,docker,githubactions,tailwind,azure&perline=4" />
 </p>
 
 #### Tools & Workflow
