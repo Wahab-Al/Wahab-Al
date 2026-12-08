@@ -1,41 +1,40 @@
 # [![Typing SVG](https://readme-typing-svg.demolab.com?font=Bebas+Neue&weight=400&size=35&pause=500&color=ff7b00&background=FFFD2D00&width=435&lines=Full+Stack+Developer+(MERN);Backend+%26+Data+Enthusiast;Architecting+Scalable+%26;Secure+Systems)](https://git.io/typing-svg)
 
-### Tech Stack
+## Tech Stack
 
 
-#### Frontend & Core Web
+##### Frontend & Core Web
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,redux,angular,&perline=5" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,redux,angular,&perline=10" height="25" />
 </p>
 
 
-#### Backend & Databases
-<p align="left">
-  <!-- باقي الآيقونات من Skillicons -->
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=5" height="48" valign="middle" /><br><br/>
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,mysql&perline=5" height="48" valign="middle" />
-  <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="48" valign="middle" />
-  <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="48" valign="middle" />
-
+##### Backend & Databases
+<div display="flex">
+<p >
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,dotnet,cs,mysql&perline=10" height="25" valign="middle" />
+  <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="20" valign="middle" /> 
+  <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="20" valign="middle" /> 
 </p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/REST_API-0052CC?style=for-the-badge&logo=postman&logoColor=white" alt="REST API" />
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSockets" />
-  <img src="https://img.shields.io/badge/MVC_Architecture-2B2B2B?style=for-the-badge" alt="MVC Architecture" />
+<p >
+  <img src="https://img.shields.io/badge/REST_API-0052CC?style=for-the-badge&logo=postman&logoColor=white" height="20" alt="REST API" />
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" height="20" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/MVC_Architecture-2B2B2B?style=for-the-badge" height="20" alt="MVC Architecture" />
 </p>
+  
+</div>
 
-#### Foundational Knowledge (DevOps & Logic)
+##### Foundational Knowledge (DevOps & Logic)
 *I am actively building my expertise in these core technologies:*
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,docker,githubactions,tailwind,azure&perline=4" />
+  <img src="https://skillicons.dev/icons?i=ts,docker,githubactions,tailwind,azure&perline=10" height="25" />
 </p>
 
-#### Tools & Workflow
+##### Tools & Workflow
 <p align="left">
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" height="48" valign="middle" />
-  <img src="https://skillicons.dev/icons?i=postman,github,vscode,jest&perline=5" valign="middle" />
-  <img src="https://raw.githubusercontent.com/colinhacks/zod/master/logo.svg" alt="Zod" width="48" height="48" valign="middle" style="margin-left: 4px;" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" height="20" valign="middle" />
+  <img src="https://skillicons.dev/icons?i=postman,github,vscode,jest&perline=10" height="25" valign="middle" />
+  <img src="https://raw.githubusercontent.com/colinhacks/zod/master/logo.svg" alt="Zod" width="48" height="25" valign="middle" style="margin-left: 4px;" />
 </p>
 
 
