@@ -40,14 +40,22 @@
 
 
 ## GitHub Metrics
-[![Wahab's GitHub stats](https://github-readme-stats.shion.dev/api?username=Wahab-Al&show_icons=true&theme=dracula)](https://github.com/Wahab-Al)
+
+[![Wahab's GitHub stats](https://github-stats-extended.vercel.app/api?username=Wahab-Al&show_icons=true&theme=dracula)](https://github.com/Wahab-Al)
+
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Wahab-Al&theme=tokyonight&hide_border=true" alt="Wahab's Streak" />
 </p>
 
-<p align="end">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Wahab-Al&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+![](https://github-contributor-stats.vercel.app/api?username=Wahab-al&limit=5&theme=tokyonight&combine&hide_border=true_all_yearly_contributions=true) 
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Wahab-Al&layout=compact&theme=tokyonight&combine&hide_border=true"
+    alt="Top Languages"
+  />
 </p>
+
 
 ---
 
@@ -59,6 +67,7 @@
     
   </a>
 </p>
+
 
 <!-- <p align="center">
   <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="50"/>
@@ -89,3 +98,4 @@
 ![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=Wahab-Al&theme=github-dark)
 
 -->
+
