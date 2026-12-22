@@ -25,7 +25,7 @@
 </div>
 
 ##### Foundational Knowledge (DevOps & Logic)
-*I am actively building my expertise in these core technologies:*
+<!-- *I am actively building my expertise in these core technologies:* -->
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ts,docker,githubactions,tailwind,azure&perline=10" height="25" />
 </p>
